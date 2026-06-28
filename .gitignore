@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Helm
+charts/*.tgz
+
+# Local kube configs (never commit real kubeconfigs)
+kubeconfig*
+*.kubeconfig
+
+# Secrets - never commit real webhook URLs, tokens, etc.
+*.secret.yaml
+secrets.yaml
